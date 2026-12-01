@@ -101,52 +101,6 @@
     </div>
   </section>
 
-  <section class="section section--cream" id="kontaktformular">
-    <div class="container container--narrow">
-      <div data-reveal>
-        <span class="eyebrow">Nachricht senden</span>
-        <h2>Schreiben Sie uns.</h2>
-        <p style="color: var(--ink-soft); margin-bottom: var(--sp-7);">
-          Wir antworten in der Regel innerhalb weniger Tage. Pflichtfelder sind mit&nbsp;* gekennzeichnet.
-        </p>
-
-        <form class="form" action="kontakt.php" method="post">
-          <div class="field">
-            <label for="name">Name *</label>
-            <input id="name" name="name" type="text" required autocomplete="name" maxlength="100" />
-          </div>
-          <div class="field">
-            <label for="email">E-Mail *</label>
-            <input id="email" name="email" type="email" required autocomplete="email" maxlength="150" />
-          </div>
-          <div class="field">
-            <label for="subject">Betreff</label>
-            <input id="subject" name="subject" type="text" maxlength="150" />
-          </div>
-          <div class="field">
-            <label for="message">Nachricht *</label>
-            <textarea id="message" name="message" required maxlength="5000"></textarea>
-          </div>
-          <!-- Spamfalle: für Menschen unsichtbar, Bots füllen sie aus. Bitte nicht entfernen. -->
-          <div class="hp" aria-hidden="true">
-            <label for="website">Dieses Feld bitte leer lassen</label>
-            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
-          </div>
-          <p class="field__hint">
-            Mit dem Absenden willigen Sie ein, dass wir Ihre Angaben zur Beantwortung Ihrer Anfrage speichern. Sie erhalten eine
-            Eingangsbestätigung an die angegebene Adresse. Mehr in der
-            <a href="datenschutz.html">Datenschutzerklärung</a>.
-          </p>
-          <div>
-            <button type="submit" class="btn btn--primary">Nachricht senden
-              <svg class="btn__arrow" viewBox="0 0 14 10" aria-hidden="true"><path d="M9 1l4 4-4 4M0 5h13" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="square"/></svg>
-            </button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
   <section class="section" id="mitgliedschaft">
     <div class="container container--narrow">
       <div class="prose" data-reveal>
